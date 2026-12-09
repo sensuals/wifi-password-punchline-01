@@ -7,12 +7,14 @@ provides /output.
 
 from pathlib import Path
 
-# The joke runs on network hierarchy as social verdict: asking for
-# the Wi-Fi before saying hello earns the guest network, and that
-# one word from her dad settles the boyfriend's status.
+# The password itself is an anonymous message to the neighbor
+# stealing the Wi-Fi: the 8:04 to 8:05 timestamps prove the
+# drilling stopped because the message landed, and the denial
+# next door closes the loop.
 ENTRY = (
-    "I asked for the Wi-Fi before I said hello at her parents' "
-    "house. Her dad smiled and gave me the guest network."
+    "We set the Wi-Fi password to 'stopthe8amdrilling' at 8:04. "
+    "The drilling stopped at 8:05. Next door denies ever being "
+    "on it."
 )
 
 
