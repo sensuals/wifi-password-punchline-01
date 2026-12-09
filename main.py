@@ -7,14 +7,13 @@ provides /output.
 
 from pathlib import Path
 
-# The password itself is an anonymous message to the neighbor
-# stealing the Wi-Fi: the 8:04 to 8:05 timestamps prove the
-# drilling stopped because the message landed, and the denial
-# next door closes the loop.
+# The password text is a household rule, and the babysitter
+# enforces it on the adult who set it: at 8 she confiscates
+# his phone and points upstairs. One mechanism, shown as a
+# physical scene, with the authority reversal as the punch.
 ENTRY = (
-    "We set the Wi-Fi password to 'stopthe8amdrilling' at 8:04. "
-    "The drilling stopped at 8:05. Next door denies ever being "
-    "on it."
+    "I gave the babysitter the password 'BedtimeIs8' — at 8 "
+    "she took my phone and pointed upstairs."
 )
 
 
